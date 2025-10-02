@@ -1,0 +1,16 @@
+# Ignore virtual environment
+my_pro/
+venv/
+.env/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore cache
+__pycache__/
+*.pyc
+
+*.pkl
+*.pickle
+*.gz
